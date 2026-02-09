@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stone Paper Scissor Game</title>
+    <link rel="stylesheet" href="stonepaper.css">
+</head>
+<body>
+    <main>
+        <div class="heading">
+            <h2>Rock Paper Scissors</h2>
+        </div>
+        <div class="choices">
+            <div class="choice " id="rock">
+                <img src="images/rock.png" />
+            </div>
+            <div class="choice " id="paper">
+                <img src="images/paper.png" />
+            </div>
+            <div class="choice " id="scissors">
+                <img src="images/scissors.png" />
+            </div>
+        </div>
+
+        <div class="scores">
+            <div class="score">
+                <p id="user-score">0</p>
+                <p>you</p>
+            </div>
+            <div class="score">
+                <p id="computer-score">0</p>
+                <p>Computer</p>
+            </div>
+        </div>
+
+        <div class="msg-container">
+            <p  id="msg">Play Your Move</p>
+        </div>
+        <div class="reset">
+            <button  id="resetbtn">Reset</button>
+        </div>
+    </main>
+
+    <script src="stonepaper.js"></script>
+</body>
+</html>
